@@ -13,6 +13,7 @@ from .coordinator import BazziteCoordinator
 PLATFORMS = [
     "sensor",
     "binary_sensor",
+    "button",
 ]
 
 
